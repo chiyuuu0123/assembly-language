@@ -1,0 +1,8 @@
+
+ Start  Stop   Length Name                   Class
+ 00000H 001FFH 00200H CALSTACK               STACK
+ 00200H 00307H 00108H CALDATA                DATA
+ 00310H 0047EH 0016FH MAINCODE               CODE
+ 00480H 00506H 00087H CALCODE                CODE
+
+Program entry point at 0031:0000

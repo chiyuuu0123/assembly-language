@@ -1,0 +1,12 @@
+Microsoft (R) Macro Assembler Version 5.00
+Copyright (C) Microsoft Corp 1981-1985, 1987.  All rights reserved.
+
+CALENDAR.ASM(190): error A2063: Operand combination illegal
+CALENDAR.ASM(208): error A2062: Missing or unreachable CS
+CALENDAR.ASM(247): error A2062: Missing or unreachable CS
+CALENDAR.ASM(255): error A2062: Missing or unreachable CS
+
+  50904 + 449256 Bytes symbol space free
+
+      0 Warning Errors
+      4 Severe  Errors

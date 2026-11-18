@@ -32,3 +32,8 @@ DONE.TXT
 __pycache__/
 Thumbs.db
 .DS_Store
+/HW6/BUILD.OK
+/HW6/RUNTEST.BAT
+/HW6/TESTS/
+/HW6/*.COD
+/HW6/*.LST

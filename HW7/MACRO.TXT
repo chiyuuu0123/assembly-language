@@ -1,0 +1,20 @@
+MAIN.LST
+				    DOS_TEXT BadYear
+ 0059  BA 003C R             1	    MOV DX,OFFSET BadYear
+ 005C  B4 09                 1	    MOV AH,09H
+ 005E  CD 21                 1	    INT 21H
+
+DISPLAY.LST
+				    DOS_TEXT WeekHeader
+ 003C  BA 0000 R             1	    MOV DX,OFFSET WeekHeader
+ 003F  B4 09                 1	    MOV AH,09H
+ 0041  CD 21                 1	    INT 21H
+
+INPUT.LST
+				    DOS_CRLF
+ 0014  B2 0D                 1	    MOV DL,0DH
+ 0016  B4 02                 2	    MOV AH,02H
+ 0018  CD 21                 2	    INT 21H
+ 001A  B2 0A                 1	    MOV DL,0AH
+ 001C  B4 02                 2	    MOV AH,02H
+ 001E  CD 21                 2	    INT 21H

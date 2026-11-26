@@ -1,0 +1,20 @@
+r
+u cs:0 f
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+t
+d ss:01fc 01ff
+q

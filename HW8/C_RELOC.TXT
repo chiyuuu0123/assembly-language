@@ -1,0 +1,70 @@
+
+Dump of file WAGE_C.OBJ
+
+File Type: COFF OBJECT
+
+RELOCATIONS #4
+                                                Symbol    Symbol
+ Offset    Type              Applied To         Index     Name
+ --------  ----------------  -----------------  --------  ------
+ 000000B5  DIR32                      00000000         A  _employees
+ 000000CB  DIR32                      00000000         A  _employees
+ 000000D5  DIR32                      00000000         9  _incomes
+ 000000FA  DIR32                      00000000        27  $SG10082
+ 00000105  REL32                      00000000        1F  _snprintf
+ 00000179  DIR32                      00000000         9  _incomes
+ 00000186  REL32                      00000000        20  _put_le
+ 00000196  DIR32                      00000000         A  _employees
+ 000001A3  REL32                      00000000        20  _put_le
+ 000001B8  REL32                      00000000        20  _put_le
+ 000001E1  REL32                      00000000        22  _build_table
+ 000001EF  REL32                      00000000        18  ___acrt_iob_func
+ 000001F8  DIR32                      00000000        28  $SG10097
+ 000001FD  REL32                      00000000        19  _fputs
+ 0000023D  REL32                      00000000        21  _get_le
+ 0000024F  REL32                      00000000        21  _get_le
+ 00000261  REL32                      00000000        21  _get_le
+ 0000026E  DIR32                      00000000        29  $SG10098
+ 00000273  REL32                      00000000        1C  _printf
+
+RELOCATIONS #5
+                                                Symbol    Symbol
+ Offset    Type              Applied To         Index     Name
+ --------  ----------------  -----------------  --------  ------
+ 00000004  DIR32                      00000000        24  ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 (`__local_stdio_printf_options'::`2'::_OptionsStorage)
+
+RELOCATIONS #6
+                                                Symbol    Symbol
+ Offset    Type              Applied To         Index     Name
+ --------  ----------------  -----------------  --------  ------
+ 00000014  REL32                      00000000        17  ___local_stdio_printf_options
+ 00000020  REL32                      00000000        1A  ___stdio_common_vfprintf
+
+RELOCATIONS #7
+                                                Symbol    Symbol
+ Offset    Type              Applied To         Index     Name
+ --------  ----------------  -----------------  --------  ------
+ 00000019  REL32                      00000000        18  ___acrt_iob_func
+ 00000022  REL32                      00000000        1B  __vfprintf_l
+
+RELOCATIONS #8
+                                                Symbol    Symbol
+ Offset    Type              Applied To         Index     Name
+ --------  ----------------  -----------------  --------  ------
+ 0000001D  REL32                      00000000        1E  _vsnprintf
+
+RELOCATIONS #9
+                                                Symbol    Symbol
+ Offset    Type              Applied To         Index     Name
+ --------  ----------------  -----------------  --------  ------
+ 00000019  REL32                      00000000        17  ___local_stdio_printf_options
+ 00000028  REL32                      00000000        1D  ___stdio_common_vsprintf
+
+  Summary
+
+          58 .chks64
+          5B .data
+          88 .debug$S
+          2F .drectve
+          7E .rdata
+         372 .text$mn

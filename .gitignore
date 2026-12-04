@@ -32,3 +32,6 @@ DONE.TXT
 __pycache__/
 Thumbs.db
 .DS_Store
+/HW8/BUILD.OK
+/HW8/*.COD
+/HW8/*.LST

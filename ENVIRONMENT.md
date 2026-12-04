@@ -39,11 +39,15 @@
     MASM.EXE
     LINK.EXE
     DEBUG.COM
+  HW8/                     # homework-08 分支
+    MASM.EXE
+    LINK.EXE
+    DEBUG.COM
 ```
 
 `tools/DOSBox` 可直接使用本地 DOSBox 的完整安装目录。MASM、LINK 和 CREF 使用课程提供的文件。DEBUG 可使用 [FreeDOS 软件仓库中的 DEBUG](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/html/en/base/debug/20250316.0/index.html)。上述工具文件均在 Git 忽略范围内。
 
-配置完成后，双击分支中的运行脚本。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW7` 目录，再输入：
+配置完成后，双击分支中的运行脚本。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW8` 目录，再输入：
 
 ```text
 mount c .
@@ -61,7 +65,9 @@ BUILD.BAT
 
 作业7先在 Windows 运行 `python HW7/CHECK.py prepare`，在 DOSBox 运行 `VERIFY.BAT`，再构建 C 版并执行 `python HW7/CHECK.py check`。脚本核对月历、近远调用与栈日志。
 
-## 作业2～7的 C 环境
+作业8在 DOSBox 运行 `VERIFY.BAT`，再构建 C 版并执行 `python HW8/CHECK.py`。脚本核对四列输出、表段的 336 字节和除法边界。
+
+## 作业2～8的 C 环境
 
 安装含“使用 C++ 的桌面开发”组件的 Visual Studio 2022 或其生成工具，使用 x86 MSVC 编译器。
 
@@ -72,4 +78,4 @@ cd HW2
 BUILD_C.cmd
 ```
 
-作业3～7使用同样的方式运行其 `BUILD_C.cmd`。编译关闭优化并保留栈帧，以便对照 C 源码阅读。`C_RAW.TXT` 是对实际 C 目标文件执行 DUMPBIN 后的输出；`C_反汇编注释.md` 解释本次结果。修改源码或更换编译器后，需要同步核对反汇编注释。
+作业3～8使用同样的方式运行其 `BUILD_C.cmd`。编译关闭优化并保留栈帧，以便对照 C 源码阅读。`C_RAW.TXT` 是对实际 C 目标文件执行 DUMPBIN 后的输出；`C_反汇编注释.md` 解释本次结果。修改源码或更换编译器后，需要同步核对反汇编注释。

@@ -2,7 +2,7 @@
 
 ## DOS 汇编环境
 
-采用 DOSBox 0.74、MASM 5.00 和 LINK 3.60。作业1另使用 FreeDOS DEBUG 和 MASM 的 CREF 工具。
+采用 DOSBox 0.74、MASM 5.00 和 LINK 3.60。需要单步或内存记录的作业使用 FreeDOS DEBUG，作业1还使用 MASM 的 CREF 工具。
 
 切换到作业分支后，将已有课程工具放到以下位置：
 
@@ -43,11 +43,15 @@
     MASM.EXE
     LINK.EXE
     DEBUG.COM
+  HW9/                     # homework-09 分支
+    MASM.EXE
+    LINK.EXE
+    DEBUG.COM
 ```
 
 `tools/DOSBox` 可直接使用本地 DOSBox 的完整安装目录。MASM、LINK 和 CREF 使用课程提供的文件。DEBUG 可使用 [FreeDOS 软件仓库中的 DEBUG](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/html/en/base/debug/20250316.0/index.html)。上述工具文件均在 Git 忽略范围内。
 
-配置完成后，双击分支中的运行脚本。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW8` 目录，再输入：
+配置完成后，双击分支中的运行脚本。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW9` 目录，再输入：
 
 ```text
 mount c .
@@ -79,3 +83,9 @@ BUILD_C.cmd
 ```
 
 作业3～8使用同样的方式运行其 `BUILD_C.cmd`。编译关闭优化并保留栈帧，以便对照 C 源码阅读。`C_RAW.TXT` 是对实际 C 目标文件执行 DUMPBIN 后的输出；`C_反汇编注释.md` 解释本次结果。修改源码或更换编译器后，需要同步核对反汇编注释。
+
+## 作业9的 16 位 C 环境
+
+使用 Open Watcom C/16。本地课程目录已解包 Windows x64 主机工具到 `tools/Watcom`。新克隆的仓库可将 Open Watcom 安装根目录放在 `tools/Watcom`，也可设置 `WATCOM` 环境变量指向安装目录。脚本查找 `binnt64` 或 `binnt` 下的 `wcl.exe`、`wdis.exe`，并使用 `h` 和 `lib286/dos`。 [验证使用的 Open Watcom 发布包](https://github.com/open-watcom/open-watcom-v2/releases/tag/2026-11-01-Build)
+
+在 Windows 执行 `HW9/BUILD_C.cmd`，生成 16 位 `OVERFLOW.EXE` 和 WDIS 反汇编。再在 DOSBox 内运行 `VERIFY.BAT`，最后用 `python HW9/CHECK.py` 核对输出、向量恢复和 DEBUG 中断栈。双击根目录的 `运行作业9.cmd` 可直接构建并演示。

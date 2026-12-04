@@ -1,0 +1,7 @@
+12 + 30 -> 42 (0x002A) CF=0 OF=0 INT4=0
+32767 + 1 -> -32768 (0x8000) CF=0 OF=1 INT4=1  signed overflow
+-32768 + -1 -> 32767 (0x7FFF) CF=1 OF=1 INT4=1  signed overflow
+-1 + 1 -> 0 (0x0000) CF=1 OF=0 INT4=0
+32766 + 1 -> 32767 (0x7FFF) CF=0 OF=0 INT4=0
+INT4 total: 2
+Vector 4 restored: yes

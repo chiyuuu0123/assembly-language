@@ -12,6 +12,7 @@
 | 作业6 | [homework-06](https://github.com/chiyuuu0123/assembly-language/tree/homework-06) | 公历月历、三种传参、跨代码段调用和跳转 | [作业6说明](https://github.com/chiyuuu0123/assembly-language/blob/homework-06/作业6说明.md) |
 | 作业7 | [homework-07](https://github.com/chiyuuu0123/assembly-language/tree/homework-07) | 多模块月历、宏展开、近远调用和 DEBUG 栈对照 | [作业7说明](https://github.com/chiyuuu0123/assembly-language/blob/homework-07/作业7说明.md) |
 | 作业8 | [homework-08](https://github.com/chiyuuu0123/assembly-language/tree/homework-08) | 多模块工资表、32 位除法与 DEBUG 内存核对 | [作业8说明](https://github.com/chiyuuu0123/assembly-language/blob/homework-08/作业8说明.md) |
+| 作业9 | [homework-09](https://github.com/chiyuuu0123/assembly-language/tree/homework-09) | C 内联汇编、INTO 溢出处理与 DEBUG 中断栈 | [作业9说明](https://github.com/chiyuuu0123/assembly-language/blob/homework-09/作业9说明.md) |
 
 ## 获取作业
 
@@ -21,13 +22,13 @@ cd assembly-language
 git switch homework-01
 ```
 
-查看其他作业时使用对应的 `git switch homework-NN`，例如 `git switch homework-08`。各作业分支从 `main` 独立创建，保存该次作业的源代码、构建脚本、说明及运行记录。
+查看其他作业时使用对应的 `git switch homework-NN`，例如 `git switch homework-09`。各作业分支从 `main` 独立创建，保存该次作业的源代码、构建脚本、说明及运行记录。
 
 ## 运行环境
 
 请先阅读 [环境配置说明](ENVIRONMENT.md)。仓库提供源码和脚本，第三方工具与构建后的可执行文件由本地环境提供。完成配置后，在对应分支双击对应的 `运行作业N.cmd`。
 
-汇编作业在 DOSBox 中运行。作业2～8的 C 版本使用 MSVC 编译为 32 位 Windows 控制台程序，并提供实际目标文件的反汇编及中文注释。
+汇编作业在 DOSBox 中运行。作业2～8的 C 版本使用 MSVC 编译为 32 位 Windows 控制台程序。作业9使用 Open Watcom C/16，C 版和汇编探针都在 DOSBox 中运行。各作业提供实际目标文件的反汇编及中文注释。
 
 ## 后续作业约定
 

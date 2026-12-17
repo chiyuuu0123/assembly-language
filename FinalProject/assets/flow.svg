@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="244" viewBox="0 0 768 244" role="img" aria-labelledby="flow-title">
+  <title id="flow-title">棋盘主循环。加载关卡与分析当前布局分别调用 Trace，绘制完成后等待下一次按键。</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#59636e"/></marker>
+  </defs>
+  <rect width="768" height="244" fill="white"/>
+  <g fill="#f6f8fa" stroke="#b8c2cc" stroke-width="1.2">
+    <rect x="4" y="16" width="218" height="82" rx="6"/>
+    <rect x="275" y="16" width="218" height="82" rx="6"/>
+    <rect x="546" y="16" width="218" height="82" rx="6"/>
+    <rect x="4" y="182" width="760" height="53" rx="6"/>
+  </g>
+  <g stroke="#59636e" fill="none" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M222 57H273"/><path d="M493 57H544"/>
+    <path d="M113 182V100"/><path d="M384 182V100"/><path d="M604 182V100"/><path d="M721 98V180"/>
+  </g>
+  <g fill="#1f2328" font-family="Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="16" text-anchor="middle">
+    <g font-family="Menlo,Consolas,monospace" font-weight="bold" font-size="18">
+      <text x="113" y="47">LoadLevel</text><text x="384" y="47">Analyze</text><text x="655" y="47">DrawScreen</text>
+    </g>
+    <text x="113" y="77">调用 Trace 筛选通关布局</text>
+    <text x="384" y="77">调用 Trace 记录当前光路</text>
+    <text x="655" y="77">调用 Present 写入显存</text>
+    <g fill="white">
+      <rect x="11" y="125" width="204" height="28"/><rect x="288" y="125" width="192" height="28"/>
+      <rect x="533" y="125" width="139" height="28"/><rect x="681" y="125" width="80" height="28"/>
+    </g>
+    <text x="113" y="145">换关或重置</text><text x="384" y="145">旋转或撤销</text>
+    <text x="604" y="145">选镜或提示</text><text x="721" y="145">画完</text>
+    <text x="384" y="214">waitKey　等待按键，按操作类型跳转到相应位置</text>
+  </g>
+</svg>

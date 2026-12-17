@@ -70,6 +70,7 @@ checkStage:
     jb waitKey
     cmp al,'8'
     ja waitKey
+    mov solved,0               ; selecting from the cover starts a new run
     jmp stageKey
 newGame:
     mov solved,0

@@ -1,0 +1,16 @@
+@echo off
+cd /d "%~dp0HW7"
+if not exist "..\tools\DOSBox\DOSBox.exe" (
+    echo DOSBox not found. See ENVIRONMENT.md.
+    pause
+    exit /b 1
+)
+start "" "..\tools\DOSBox\DOSBox.exe" -noconsole -conf DOSBOX.CONF -c "mount c ." -c "c:" -c "DEMO.BAT"
+call BUILD_C.cmd
+if errorlevel 1 (
+    pause
+    exit /b 1
+)
+echo === Assignment 7: C reference, Windows x86 ===
+CAL_C.EXE
+pause

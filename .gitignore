@@ -32,3 +32,10 @@ DONE.TXT
 __pycache__/
 Thumbs.db
 .DS_Store
+
+# Local homework builds and verification output
+/HW[3-9]/BUILD.OK
+/HW[3-9]/*.LST
+/HW[3-8]/*.COD
+/HW[3567]/TESTS/
+/HW[3567]/RUNTEST.BAT

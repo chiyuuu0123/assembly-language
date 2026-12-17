@@ -1,0 +1,5 @@
+TRACE.LST
+ 0000  E8 0015 R		    CALL LocalNear
+ 0003  9A 0000 ---- R		    CALL FAR PTR LocalFar
+ 0008  E8 0000 E		    CALL NEAR PTR ExternalNear
+ 000B  9A 0000 ---- E		    CALL FAR PTR ExternalFar

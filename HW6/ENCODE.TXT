@@ -1,0 +1,10 @@
+MainCode=0031h and CalCode=0048h relative to MZ load segment.
+
+MainCode:000E  E8 44 00       near CALL ReadNumber
+MainCode:0011  73 03          short JNC YearOK
+MainCode:0013  E9 45 01       near JMP RetryYear
+MainCode:0035  9A 26 00 48 00 far CALL FirstWeekday
+MainCode:0050  EA 82 00 48 00 far JMP CalendarExit
+MainCode:00DE  EB EE          short JMP NameChar
+CalCode:0081   CB             RETF
+MZ relocation entries for the far segment words: 0031:0038 and 0031:0053.

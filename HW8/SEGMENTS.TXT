@@ -1,0 +1,7 @@
+ Start  Stop   Length Name                   Class
+ 00000H 001FFH 00200H APPSTACK               STACK
+ 00200H 0031FH 00120H SOURCEDATA             DATA
+ 00320H 0046FH 00150H TABLEDATA              DATA
+ 00470H 00595H 00126H APPCODE                CODE
+
+Program entry point at 0047:0000

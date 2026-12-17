@@ -4,7 +4,7 @@
 
 采用 DOSBox 0.74、MASM 5.00 和 LINK 3.60。需要单步或内存记录的作业使用 FreeDOS DEBUG，作业1还使用 MASM 的 CREF 工具。
 
-切换到作业分支后，将已有课程工具放到以下位置：
+所有作业共用根目录下的 `tools/DOSBox`。按需将已有课程工具放入对应的作业目录。
 
 ```text
 仓库根目录/
@@ -13,37 +13,37 @@
       DOSBox.exe
       SDL.dll
       SDL_net.dll
-  HW1/                     # homework-01 分支
+  HW1/
     MASM.EXE
     LINK.EXE
     CREF.EXE
     DEBUG.COM
-  HW2/                     # homework-02 分支
+  HW2/
     MASM.EXE
     LINK.EXE
-  HW3/                     # homework-03 分支
+  HW3/
     MASM.EXE
     LINK.EXE
-  HW4/                     # homework-04 分支
+  HW4/
     MASM.EXE
     LINK.EXE
-  HW5/                     # homework-05 分支
-    MASM.EXE
-    LINK.EXE
-    DEBUG.COM
-  HW6/                     # homework-06 分支
+  HW5/
     MASM.EXE
     LINK.EXE
     DEBUG.COM
-  HW7/                     # homework-07 分支
+  HW6/
     MASM.EXE
     LINK.EXE
     DEBUG.COM
-  HW8/                     # homework-08 分支
+  HW7/
     MASM.EXE
     LINK.EXE
     DEBUG.COM
-  HW9/                     # homework-09 分支
+  HW8/
+    MASM.EXE
+    LINK.EXE
+    DEBUG.COM
+  HW9/
     MASM.EXE
     LINK.EXE
     DEBUG.COM
@@ -51,7 +51,7 @@
 
 `tools/DOSBox` 可直接使用本地 DOSBox 的完整安装目录。MASM、LINK 和 CREF 使用课程提供的文件。DEBUG 可使用 [FreeDOS 软件仓库中的 DEBUG](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/html/en/base/debug/20250316.0/index.html)。上述工具文件均在 Git 忽略范围内。
 
-配置完成后，双击分支中的运行脚本。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW9` 目录，再输入：
+配置完成后，在 Windows 下双击仓库根目录的 `运行作业N.cmd`。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW9` 目录，再输入：
 
 ```text
 mount c .

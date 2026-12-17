@@ -1,0 +1,30 @@
+光路维修站（Beam Relay）    张国雄 2352875
+
+1. 运行
+BEAM 目录中的 BEAM.EXE 是 16 位 DOS 程序。解压后用 DOSBox 运行。
+已经编译好，无须安装汇编器。单独复制 BEAM.EXE 也能运行。
+在 Windows 下可把 BEAM 文件夹放到 C:\BEAM，再在 DOSBox 中依次输入
+
+mount c c:\beam
+c:
+beam.exe
+
+如果 C 盘已经挂载，请换一个空闲盘符。路径尽量只用英文。
+macOS 上可用 DOSBox Staging，从终端进入 BEAM 目录后执行
+"/Applications/DOSBox Staging.app/Contents/MacOS/dosbox" -c "mount c ." -c "c:" -c "beam.exe" -c "exit"
+如安装位置不同，请相应调整应用程序路径。
+
+2. 玩法
+将青色发射器的光引到紫色接收器，避免撞上深蓝色方块。接收器变绿即过关。
+左右方向键或 Tab 循环选镜，空格旋转，H 只选择推荐镜子，U 撤销，R 重置。
+标题页按回车开始，1 至 8 选关，过关后按回车前进，Esc 退出。第一关按一次空格即可点亮目标。
+TURNS 是当前保留的旋转次数。MIN 仅计算到最近解还要翻转几面镜子，
+不计选镜、撤销或重置。达到 99 次后需先撤销或重置。八关全通后按回车查看结算页，再按回车重新开始。退出不存档。
+
+3. 重新编译
+将 BEAM.ASM、MAPS.INC、ART.INC、VIDEO.INC 放在同一目录。
+本次使用 JWasm 2.12pre，在该目录下执行
+jwasm -0 -mz -WX -Fo=BEAM.EXE BEAM.ASM
+-0 限定 8086 指令，-mz 直接生成 DOS MZ 文件。工具可从 https://jwasm.github.io/ 获取。
+源码使用 MASM 风格语法。本次未使用课程版 MASM 5.00 或 LINK 3.60 编译。
+模拟器和汇编器均不随提交包分发。

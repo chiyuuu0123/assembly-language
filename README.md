@@ -2,6 +2,8 @@
 
 使用 MASM 5.00、DOSBox 和 DEBUG 学习 8086 汇编语言。全部作业都在 `main`，按编号存放在 `HW1` 至 `HW9`。
 
+期末项目 [光路维修站](FinalProject/) 已附 DOS 可执行文件。Windows 下解压整个仓库，双击 [FinalProject/RUN.cmd](FinalProject/RUN.cmd) 即可试玩。脚本优先使用课程的 `tools/DOSBox/DOSBox.exe`，也会查找常见安装目录和 PATH。若找不到模拟器，可把 `FinalProject/BEAM/BEAM.EXE` 拖到 DOSBox.exe 上。
+
 | 作业说明 | 源码与记录 | 主要内容 | Windows 入口 |
 | --- | --- | --- | --- |
 | [作业1](HW1/作业1说明.md) | [HW1](HW1/) | 搭建环境，常规方式及直接写内存方式运行 Hello world | [运行作业1.cmd](HW1/运行作业1.cmd) |
@@ -23,7 +25,7 @@ cd assembly-language
 
 克隆一次即可获取全部作业。按[环境配置说明](ENVIRONMENT.md)准备工具，然后在 Windows 下打开对应的作业目录，双击启动脚本。例如，进入 `HW3/` 后双击 `运行作业3.cmd`。
 
-汇编程序在 DOSBox 中运行。作业 2 至 8 的 C 版本用 MSVC 编译为 32 位 Windows 控制台程序。作业 9 使用 Open Watcom C/16，C 版和汇编探针都在 DOSBox 中运行。第三方工具和构建后的可执行文件由本地环境提供。
+汇编程序在 DOSBox 中运行。作业 2 至 8 的 C 版本用 MSVC 编译为 32 位 Windows 控制台程序。作业 9 使用 Open Watcom C/16，C 版和汇编探针都在 DOSBox 中运行。第三方工具和 HW1 至 HW9 的可执行文件由本地环境提供。
 
 ### 作业说明
 

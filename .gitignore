@@ -11,6 +11,9 @@
 *.zip
 *.ZIP
 
+# The final project includes its standalone DOS build for Windows testing.
+!/FinalProject/BEAM/BEAM.EXE
+
 # Build intermediates; selected text listings are committed intentionally
 *.obj
 *.OBJ

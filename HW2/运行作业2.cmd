@@ -1,5 +1,5 @@
 @echo off
-cd /d "%~dp0HW2"
+cd /d "%~dp0"
 call BUILD_C.cmd
 if errorlevel 1 (
     pause

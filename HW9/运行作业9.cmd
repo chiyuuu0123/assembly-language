@@ -1,7 +1,7 @@
 @echo off
-cd /d "%~dp0HW9"
+cd /d "%~dp0"
 if not exist "..\tools\DOSBox\DOSBox.exe" (
-    echo DOSBox not found. See ENVIRONMENT.md.
+    echo DOSBox not found. See ..\ENVIRONMENT.md.
     pause
     exit /b 1
 )

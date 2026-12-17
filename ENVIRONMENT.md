@@ -51,7 +51,7 @@
 
 `tools/DOSBox` 可直接使用本地 DOSBox 的完整安装目录。MASM、LINK 和 CREF 使用课程提供的文件。DEBUG 可使用 [FreeDOS 软件仓库中的 DEBUG](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/latest/html/en/base/debug/20250316.0/index.html)。上述工具文件均在 Git 忽略范围内。
 
-配置完成后，在 Windows 下双击仓库根目录的 `运行作业N.cmd`。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW9` 目录，再输入：
+配置完成后，在 Windows 下双击对应作业目录中的 `运行作业N.cmd`。脚本将作业目录映射为 DOSBox 的 `C:`；也可先将 DOSBox 的当前工作目录设为对应的 `HW1`～`HW9` 目录，再输入：
 
 ```text
 mount c .
@@ -88,4 +88,4 @@ BUILD_C.cmd
 
 使用 Open Watcom C/16。本地课程目录已解包 Windows x64 主机工具到 `tools/Watcom`。新克隆的仓库可将 Open Watcom 安装根目录放在 `tools/Watcom`，也可设置 `WATCOM` 环境变量指向安装目录。脚本查找 `binnt64` 或 `binnt` 下的 `wcl.exe`、`wdis.exe`，并使用 `h` 和 `lib286/dos`。 [验证使用的 Open Watcom 发布包](https://github.com/open-watcom/open-watcom-v2/releases/tag/2026-11-01-Build)
 
-在 Windows 执行 `HW9/BUILD_C.cmd`，生成 16 位 `OVERFLOW.EXE` 和 WDIS 反汇编。再在 DOSBox 内运行 `VERIFY.BAT`，最后用 `python HW9/CHECK.py` 核对输出、向量恢复和 DEBUG 中断栈。双击根目录的 `运行作业9.cmd` 可直接构建并演示。
+在 Windows 执行 `HW9/BUILD_C.cmd`，生成 16 位 `OVERFLOW.EXE` 和 WDIS 反汇编。再在 DOSBox 内运行 `VERIFY.BAT`，最后用 `python HW9/CHECK.py` 核对输出、向量恢复和 DEBUG 中断栈。双击 `HW9/运行作业9.cmd` 可直接构建并演示。

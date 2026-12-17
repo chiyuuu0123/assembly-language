@@ -1,7 +1,7 @@
 @echo off
-cd /d "%~dp0HW3"
+cd /d "%~dp0"
 if not exist "..\tools\DOSBox\DOSBox.exe" (
-    echo DOSBox not found. See ENVIRONMENT.md for setup instructions.
+    echo DOSBox not found. See ..\ENVIRONMENT.md.
     pause
     exit /b 1
 )
@@ -11,6 +11,6 @@ if errorlevel 1 (
     exit /b 1
 )
 start "" "..\tools\DOSBox\DOSBox.exe" -noconsole -conf DOSBOX.CONF -c "mount c ." -c "c:" -c "DEMO.BAT"
-echo === Assignment 3: C version, Windows x86 ===
-SUM_C.EXE
+echo === Assignment 5: C version, Windows x86 ===
+FIB_C.EXE
 pause

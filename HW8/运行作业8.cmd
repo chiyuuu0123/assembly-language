@@ -1,7 +1,7 @@
 @echo off
-cd /d "%~dp0HW7"
+cd /d "%~dp0"
 if not exist "..\tools\DOSBox\DOSBox.exe" (
-    echo DOSBox not found. See ENVIRONMENT.md.
+    echo DOSBox not found. See ..\ENVIRONMENT.md.
     pause
     exit /b 1
 )
@@ -11,6 +11,6 @@ if errorlevel 1 (
     pause
     exit /b 1
 )
-echo === Assignment 7: C reference, Windows x86 ===
-CAL_C.EXE
+echo === Assignment 8: C reference, Windows x86 ===
+WAGE_C.EXE
 pause

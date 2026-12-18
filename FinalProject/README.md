@@ -41,6 +41,3 @@
 
 [开发文档](项目开发文档.pdf)记录了算法、八关验证结果及关卡调整过程。第 5 至第 7 关各有两条通关路线，全部 41 面镜子都能在某种布局中被照到。图片取自提交程序的显存回放，按整数倍放大。
 
-## 参考
-
-课程知识点参照[本学期汇编作业](https://github.com/chiyuuu0123/assembly-language)。项目展示参考 [MinmusLin 的课程项目](https://github.com/MinmusLin/Assembly_Language_Course_Assignments/tree/main/Project_Space_Invaders)的开场、游戏、胜利三段组织方式。开发文档编排参考 [EggplantCasserole 的课程报告](https://github.com/EggplantCasserole/ASM/blob/master/%E6%9C%9F%E6%9C%AB%E9%A1%B9%E7%9B%AE/%E6%B1%87%E7%BC%96%E6%9C%9F%E6%9C%AB.pdf)。本项目的光路算法、地图和游戏画面为本次项目编写。
